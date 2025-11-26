@@ -1,0 +1,51 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0 auto
+}
+
+.like {
+  margin-right: 4px;
+  padding: 6px 12px;
+  border-radius: 3px;
+  border: none;
+  background-color: #05b405;
+  color: #fff;
+  cursor: pointer;
+}
+
+.dislike {
+  margin-right: 4px;
+  padding: 6px 14px;
+  border-radius: 3px;
+  border: none;
+  background-color: #d70c0c;
+  color: #fff;
+  cursor: pointer;
+}
+
+.like:hover {
+  background-color: #077a07;
+}
+
+.dislike:hover {
+  background-color: #930404;
+}
+
+.progressBarContainer {
+  margin-top: 30px;
+  width: 60%; 
+  background-color: #d70c0c; /* Red background for the whole bar */
+  border-radius: 3px; 
+  overflow: hidden; 
+  height: 15px; 
+}
+
+.progressBar {
+  height: 100%;
+  background-color: #05b405; 
+  transition: width 0.4s ease-in-out; /* Smooth transition */
+}
